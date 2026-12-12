@@ -12,7 +12,6 @@ Descriptive Statistics, Inferential Statistics, Hypothesis Testing, A/B Testing
 Power BI(Power Query, DAX), ETL, Data Modelling, KPI Dashboarding
 Azure Cloud Fundamentals, Azure Data Factory(ADF), End-to-End Data Pipeline for Data Ingestion, Transforming and Publishing
 
-
 -----
 
 ## 📁 Projects
